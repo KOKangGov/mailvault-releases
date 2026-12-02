@@ -1,6 +1,6 @@
 # MailVault 개인정보 처리방침
 
-시행일: 2026년 12월 1일
+시행일: 2026년 12월 2일
 
 MailVault(이하 "앱")는 사용자의 이메일을 **사용자 본인의 PC에 보관하고 검색**하는 Windows 앱입니다.
 앱 개발자는 사용자의 메일·계정 정보를 수집하거나 받아 보지 않으며, 이를 위한 서버도 운영하지 않습니다.
@@ -23,6 +23,7 @@ MailVault(이하 "앱")는 사용자의 이메일을 **사용자 본인의 PC에
 - **사용자의 메일 서버** (예: Gmail, 네이버, Outlook): 사용자가 연결한 계정의 메일을 가져오고, 사용자가 "메일함 정리"를 실행한 경우 보관이 확인된 메일을 메일 서버의 휴지통으로 옮깁니다.
 - **Microsoft 로그인** (Outlook·Hotmail 계정을 연결한 경우): 메일 읽기 권한을 받기 위해 Microsoft 로그인 서비스에 연결합니다. 비밀번호는 Microsoft 화면에서만 입력되며 앱은 받지 않습니다.
 - **Anthropic (Claude API)** — AI 기능을 켜고 "AI 요약"을 누른 경우에만: 해당 메일의 제목·보낸 사람·본문·첨부파일 이름이 사용자 본인의 API 키로 Anthropic에 전송됩니다. 이용 조건은 Anthropic의 정책을 따릅니다.
+- **백업 위치** (백업을 켠 경우만): 사용자가 고른 OneDrive(앱 전용 폴더 'Apps/MailVault') 또는 폴더에 메일·첨부파일을 올립니다. 올리기 전에 사용자가 정한 **백업 비밀번호로 암호화**하므로 OneDrive를 포함해 누구도 내용을 볼 수 없습니다. 백업 비밀번호는 사용자 PC에만 암호화해 저장됩니다.
 - **업데이트 확인** (Microsoft Store 이외의 설치본): 새 버전 확인을 위해 GitHub에 연결합니다. 이때 메일이나 계정 정보는 보내지 않습니다.
 
 앱은 광고, 사용 통계 수집, 추적 기능을 포함하지 않습니다.
@@ -53,7 +54,8 @@ https://github.com/KOKangGov/mailvault-releases/issues
 MailVault stores and searches your email **locally on your own PC**. The developer does not collect, receive, or store your emails, account information, passwords, or tokens, and operates no server for this purpose.
 
 - Emails, attachments, contacts, account settings, and credentials (encrypted with a Windows-protected key) are stored only on your PC.
-- The app connects only to: your own mail servers (IMAP), Microsoft sign-in (for Outlook/Hotmail accounts), Anthropic's Claude API (only when you enable AI and request a summary, using your own API key), and GitHub (update checks for non-Store builds; no personal data sent).
+- Optional backups are encrypted with your own backup password before being written to the OneDrive app folder (Apps/MailVault) or a folder you choose.
+- The app connects only to: your own mail servers (IMAP), your OneDrive app folder (only if you enable backup), Microsoft sign-in (for Outlook/Hotmail accounts), Anthropic's Claude API (only when you enable AI and request a summary, using your own API key), and GitHub (update checks for non-Store builds; no personal data sent).
 - No ads, analytics, or tracking.
 - Data remains until you delete it in the app or remove the app data folder. Disconnecting an account deletes its stored credentials.
 - Contact: https://github.com/KOKangGov/mailvault-releases/issues
