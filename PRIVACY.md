@@ -28,7 +28,7 @@ MailVault(이하 "앱")는 사용자의 이메일을 **사용자 본인의 PC에
   - "요약"(첨부파일): 해당 첨부파일의 내용(문서에서 뽑은 글자, 또는 사진·스캔 PDF 파일 자체)과 메일 제목
   - "AI 검색": 사용자가 입력한 검색 문장 (메일 내용은 보내지 않음)
   - "AI 정리": 대상 메일의 보낸 사람 이름·주소·통수·제목(일부는 본문 앞부분), 또는 첨부파일의 이름·크기·보낸 사람·메일 제목
-- **백업 위치** (백업을 켠 경우만): 사용자가 고른 OneDrive(앱 전용 폴더 'Apps/MailVault') 또는 폴더에 메일·첨부파일을 올립니다. 올리기 전에 사용자가 정한 **백업 비밀번호로 암호화**하므로 OneDrive를 포함해 누구도 내용을 볼 수 없습니다. 백업 비밀번호는 사용자 PC에만 암호화해 저장됩니다.
+- **백업 위치** (백업을 켠 경우만): 사용자가 고른 OneDrive(앱 전용 폴더 'Apps/MailVault'), Google Drive(내 드라이브의 'MailVault 백업' 폴더 — MailVault가 만든 파일만 접근하는 drive.file 권한) 또는 폴더에 메일·첨부파일을 올립니다. 올리기 전에 사용자가 정한 **백업 비밀번호로 암호화**하므로 OneDrive·Google을 포함해 누구도 내용을 볼 수 없습니다. 백업 비밀번호는 사용자 PC에만 암호화해 저장됩니다.
 - **업데이트 확인** (Microsoft Store 이외의 설치본): 새 버전 확인을 위해 GitHub에 연결합니다. 이때 메일이나 계정 정보는 보내지 않습니다.
 
 앱은 광고, 사용 통계 수집, 추적 기능을 포함하지 않습니다.
@@ -59,8 +59,8 @@ https://github.com/KOKangGov/mailvault-releases/issues
 MailVault stores and searches your email **locally on your own PC**. The developer does not collect, receive, or store your emails, account information, passwords, or tokens, and operates no server for this purpose.
 
 - Emails, attachments, contacts, account settings, and credentials (encrypted with a Windows-protected key) are stored only on your PC.
-- Optional backups are encrypted with your own backup password before being written to the OneDrive app folder (Apps/MailVault) or a folder you choose.
-- The app connects only to: your own mail servers (IMAP), your OneDrive app folder (only if you enable backup), Microsoft sign-in (for Outlook/Hotmail accounts), Anthropic's Claude API (only when you enable AI and run an AI feature — summary, AI search, or AI cleanup — using your own API key; only the data needed for that feature is sent), and GitHub (update checks for non-Store builds; no personal data sent).
+- Optional backups are encrypted with your own backup password before being written to the OneDrive app folder (Apps/MailVault), the 'MailVault 백업' folder in your Google Drive (drive.file scope: the app can only see files it created), or a folder you choose.
+- The app connects only to: your own mail servers (IMAP), your OneDrive app folder or Google Drive (only if you enable backup to it), Microsoft sign-in (for Outlook/Hotmail accounts), Google sign-in (only for Google Drive backup), Anthropic's Claude API (only when you enable AI and run an AI feature — summary, AI search, or AI cleanup — using your own API key; only the data needed for that feature is sent), and GitHub (update checks for non-Store builds; no personal data sent).
 - No ads, analytics, or tracking.
 - Data remains until you delete it in the app or remove the app data folder. Disconnecting an account deletes its stored credentials.
 - Contact: https://github.com/KOKangGov/mailvault-releases/issues
